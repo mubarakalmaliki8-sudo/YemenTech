@@ -1,0 +1,568 @@
+/* 🌌 أنماط الكون الأساسية */
+:root {
+    --cosmic-blue: #0a0e29;
+    --neon-blue: #00a8ff;
+    --neon-purple: #9d4edd;
+    --cosmic-purple: #5a189a;
+    --starlight: #e0e0e0;
+    --galaxy-dark: #03071e;
+    --electric-blue: #0077b6;
+    --hologram-green: #80ffdb;
+    --portal-glow: rgba(128, 255, 219, 0.5);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'Courier New', monospace;
+}
+
+body {
+    background: linear-gradient(135deg, var(--cosmic-blue), var(--galaxy-dark), var(--cosmic-purple));
+    color: var(--starlight);
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* 🌟 خلفية النجوم المتحركة */
+.cosmic-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.star {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 5s infinite alternate;
+}
+
+@keyframes twinkle {
+
+    0%,
+    100% {
+        opacity: 0.3;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+/* 🔮 الحاوية الرئيسية */
+.login-container {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    perspective: 1000px;
+}
+
+/* 💎 الكريستالة الكونية */
+.crystal-portal {
+    background: rgba(10, 14, 41, 0.7);
+    backdrop-filter: blur(12px);
+    border-radius: 25px;
+    border: 2px solid var(--portal-glow);
+    box-shadow:
+        0 0 60px rgba(0, 168, 255, 0.4),
+        0 0 120px rgba(157, 78, 221, 0.3),
+        inset 0 0 60px rgba(128, 255, 219, 0.2);
+    padding: 50px 40px;
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+    overflow: hidden;
+    transform-style: preserve-3d;
+    transition: all 0.6s ease;
+    animation: portalFloat 8s infinite alternate ease-in-out;
+}
+
+.crystal-portal::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent, var(--portal-glow), transparent);
+    transform: rotate(45deg);
+    animation: hologramFlow 8s linear infinite;
+}
+
+@keyframes portalFloat {
+    0% {
+        transform: translateY(0px) rotateX(1deg);
+    }
+
+    100% {
+        transform: translateY(-10px) rotateX(-1deg);
+    }
+}
+
+@keyframes hologramFlow {
+    0% {
+        transform: rotate(45deg) translateY(-100%);
+    }
+
+    100% {
+        transform: rotate(45deg) translateY(100%);
+    }
+}
+
+/* 🚀 قسم الترحيب */
+.login-left {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.login-left-img {
+    font-size: 4rem;
+    margin-bottom: 25px;
+    color: var(--neon-blue);
+    text-shadow: 0 0 20px var(--neon-blue);
+    animation: iconPulse 3s infinite alternate;
+}
+
+@keyframes iconPulse {
+    0% {
+        transform: scale(1);
+        text-shadow: 0 0 20px var(--neon-blue);
+    }
+
+    100% {
+        transform: scale(1.1);
+        text-shadow: 0 0 30px var(--hologram-green);
+    }
+}
+
+.login-left h2 {
+    font-size: 2.2rem;
+    background: linear-gradient(45deg, var(--neon-blue), var(--hologram-green));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px rgba(0, 168, 255, 0.6);
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.login-left p {
+    color: rgba(224, 224, 224, 0.9);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* 📧 قسم النموذج */
+.login-right {
+    position: relative;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.login-header h2 {
+    font-size: 2rem;
+    color: var(--starlight);
+    margin-bottom: 12px;
+    text-shadow: 0 0 10px var(--neon-blue);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.login-header p {
+    color: rgba(224, 224, 224, 0.8);
+    font-size: 1rem;
+}
+
+/* 🎛️ حقول الإدخال */
+.form-group {
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--starlight);
+    font-weight: 500;
+    font-size: 1rem;
+    text-shadow: 0 0 5px var(--neon-blue);
+}
+
+.input-group {
+    position: relative;
+    transition: all 0.4s ease;
+}
+
+.input-group:hover {
+    transform: translateY(-2px);
+}
+
+.form-control {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    border: 2px solid rgba(128, 255, 219, 0.3);
+    border-radius: 12px;
+    padding: 16px 20px 16px 50px;
+    color: var(--starlight);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    outline: none;
+    font-family: 'Courier New', monospace;
+}
+
+.form-control:focus {
+    border-color: var(--neon-blue);
+    box-shadow: 0 0 25px rgba(0, 168, 255, 0.6);
+    background: rgba(0, 168, 255, 0.15);
+    transform: scale(1.02);
+}
+
+.input-group-text {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--neon-blue);
+    z-index: 2;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus+.input-group-text {
+    color: var(--hologram-green);
+    text-shadow: 0 0 15px var(--hologram-green);
+    animation: iconBounce 0.6s ease;
+}
+
+@keyframes iconBounce {
+
+    0%,
+    100% {
+        transform: translateY(-50%);
+    }
+
+    50% {
+        transform: translateY(-55%);
+    }
+}
+
+.invalid-feedback {
+    color: #ff6b6b;
+    font-size: 0.85rem;
+    margin-top: 8px;
+    text-shadow: 0 0 5px #ff6b6b;
+}
+
+/* ✅ خيار التذكر */
+.form-check {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.form-check-input {
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 2px solid var(--neon-blue);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form-check-input:checked {
+    background: var(--neon-blue);
+    border-color: var(--neon-blue);
+}
+
+.form-check-label {
+    color: var(--starlight);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.form-check-label:hover {
+    color: var(--hologram-green);
+    text-shadow: 0 0 5px var(--hologram-green);
+}
+
+.float-start {
+    color: var(--neon-blue);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.float-start:hover {
+    color: var(--hologram-green);
+    text-shadow: 0 0 5px var(--hologram-green);
+}
+
+/* 🎮 أزرار البوابة */
+.btn-login {
+    width: 100%;
+    background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple));
+    border: none;
+    border-radius: 12px;
+    padding: 18px;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 0 20px rgba(0, 168, 255, 0.4);
+}
+
+.btn-login::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transform: rotate(45deg);
+    transition: all 0.6s ease;
+    animation: portalPulse 3s infinite;
+}
+
+@keyframes portalPulse {
+
+    0%,
+    100% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+.btn-login:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 0 40px rgba(157, 78, 221, 0.6);
+}
+
+.btn-login:active {
+    transform: translateY(2px);
+}
+
+/* 🔄 الفاصل */
+.separator {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 30px 0;
+    color: var(--starlight);
+    opacity: 0.7;
+}
+
+.separator::before,
+.separator::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid var(--portal-glow);
+}
+
+.separator::before {
+    margin-left: 15px;
+}
+
+.separator::after {
+    margin-right: 15px;
+}
+
+/* 🆕 زر إنشاء حساب */
+.btn-create-account {
+    width: 100%;
+    background: transparent;
+    border: 2px solid var(--neon-purple);
+    border-radius: 12px;
+    padding: 16px;
+    color: var(--neon-purple);
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-create-account:hover {
+    background: var(--neon-purple);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 0 30px rgba(157, 78, 221, 0.5);
+}
+
+/* 📝 تذييل النموذج */
+.form-footer {
+    text-align: center;
+    margin-top: 30px;
+    color: rgba(224, 224, 224, 0.7);
+}
+
+.form-footer a {
+    color: var(--neon-blue);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.form-footer a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--neon-blue);
+    transition: width 0.3s ease;
+}
+
+.form-footer a:hover::after {
+    width: 100%;
+}
+
+.form-footer a:hover {
+    color: var(--hologram-green);
+    text-shadow: 0 0 10px var(--hologram-green);
+}
+
+/* ✨ تأثيرات الجسيمات */
+.cosmic-particle {
+    position: absolute;
+    background: var(--portal-glow);
+    border-radius: 50%;
+    pointer-events: none;
+    opacity: 0;
+    animation: particleFloat 2s ease-out forwards;
+}
+
+@keyframes particleFloat {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(var(--tx), var(--ty)) scale(0);
+    }
+}
+
+/* 📱 التكيف مع الشاشات المختلفة */
+@media (max-width: 768px) {
+    .login-container {
+        padding: 15px;
+    }
+
+    .crystal-portal {
+        padding: 30px 25px;
+        border-radius: 20px;
+    }
+
+    .login-left h2 {
+        font-size: 1.8rem;
+    }
+
+    .login-header h2 {
+        font-size: 1.7rem;
+    }
+
+    .btn-login,
+    .btn-create-account {
+        padding: 15px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .crystal-portal {
+        padding: 25px 20px;
+    }
+
+    .login-left-img {
+        font-size: 3rem;
+    }
+
+    .login-left h2 {
+        font-size: 1.6rem;
+    }
+
+    .login-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .form-control {
+        padding: 14px 15px 14px 45px;
+    }
+}
+
+/* 🎭 تأثيرات الحركة للعناصر */
+.crystal-portal>* {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: cosmicReveal 0.8s forwards;
+}
+
+@keyframes cosmicReveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* تأخيرات للحركات */
+.login-left {
+    animation-delay: 0.1s;
+}
+
+.login-header {
+    animation-delay: 0.2s;
+}
+
+.form-group:nth-child(1) {
+    animation-delay: 0.3s;
+}
+
+.form-group:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.form-check {
+    animation-delay: 0.5s;
+}
+
+.btn-login {
+    animation-delay: 0.6s;
+}
+
+.separator {
+    animation-delay: 0.7s;
+}
+
+.btn-create-account {
+    animation-delay: 0.8s;
+}
+
+.form-footer {
+    animation-delay: 0.9s;
+}

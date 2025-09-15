@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YemenTech - البوابة الكونية</title>
+
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="../libs/bootstrap/css/bootstrap.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="../libs/font-awesome/css/all.min.css">
+
+    <!-- WowSlider -->
+    <link rel="stylesheet" href="../libs/wow-slider/css/style.css">
+
+    <!-- Toast Notification -->
+    <link rel="stylesheet" href="../libs/toast-notification/toast.min.css">
+
+    <!-- Login CSS -->
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+
+<body>
+    <!-- خلفية النجوم -->
+    <div class="cosmic-background" id="cosmicBackground"></div>
+
+    <!-- البوابة الكونية -->
+    <div class="login-container">
+        <div class="crystal-portal">
+            <!-- قسم الترحيب -->
+            <div class="login-left">
+                <div class="login-left-img">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h2>YemenTech</h2>
+                <p>البوابة الكونية للعالم الرقمي</p>
+            </div>
+
+            <!-- قسم النموذج -->
+            <div class="login-right">
+                <div class="login-header">
+                    <h2>تسجيل الدخول</h2>
+                    <p>ادخل بياناتك للوصول إلى البوابة</p>
+                </div>
+
+                <form action="index.html" method="get">
+                    <div class="form-group">
+                        <label for="username">اسم المستخدم أو البريد الإلكتروني</label>
+                        <div class="input-group">
+                            <input type="text" class="form-control" id="username"
+                                placeholder="أدخل اسم المستخدم أو البريد الإلكتروني" required>
+                            <span class="input-group-text"><i class="fas fa-user-astronaut"></i></span>
+                        </div>
+                        <div class="invalid-feedback">يرجى إدخال اسم مستخدم أو بريد إلكتروني صحيح</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">كلمة المرور الكونية</label>
+                        <div class="input-group">
+                            <input type="password" class="form-control" id="password" placeholder="أدخل كلمة المرور"
+                                required>
+                            <span class="input-group-text"><i class="fas fa-lock"></i></span>
+                        </div>
+                        <div class="invalid-feedback">كلمة المرور يجب أن تحتوي على 6 أحرف على الأقل</div>
+                    </div>
+
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input" id="remember">
+                        <label class="form-check-label" for="remember">تذكرني في هذا الكون</label>
+                        <a href="#" class="float-start">نسيت كلمة المرور؟</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-login">الدخول إلى البوابة</button>
+                </form>
+
+                <div class="separator">أو</div>
+
+                <a href="signup.html" class="btn btn-create-account">إنشاء حساب جديد</a>
+
+                <div class="form-footer">
+                    <p>بالنقر على "إنشاء حساب جديد" فإنك توافق على <a href="#">شروط الخدمة</a> و <a href="#">سياسة
+                            الخصوصية</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- jQuery -->
+    <script src="../libs/jquery/jquery.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="../libs/bootstrap/js/bootstrap.min.js"></script>
+
+    <!-- WowSlider JS -->
+    <script src="../libs/wow-slider/js/wow.min.js"></script>
+
+    <!-- Toast Notification JS -->
+    <script src="../libs/toast-notification/toast.min.js"></script>
+
+    <!-- Main JS -->
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

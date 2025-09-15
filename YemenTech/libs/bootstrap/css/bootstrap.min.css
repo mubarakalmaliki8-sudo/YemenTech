@@ -1,0 +1,168 @@
+/* notification.css - أنماط الإشعارات */
+.notification-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    max-width: 350px;
+}
+
+.notification {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+    overflow: hidden;
+    animation: slideInRight 0.3s ease;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.notification.hiding {
+    animation: slideOutRight 0.3s ease;
+    opacity: 0;
+}
+
+.notification.success {
+    border-left: 4px solid #28a745;
+}
+
+.notification.error {
+    border-left: 4px solid #dc3545;
+}
+
+.notification.warning {
+    border-left: 4px solid #ffc107;
+}
+
+.notification.info {
+    border-left: 4px solid #3a86ff;
+}
+
+.notification-content {
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+}
+
+.notification-icon {
+    margin-left: 15px;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.notification.success .notification-icon {
+    color: #28a745;
+}
+
+.notification.error .notification-icon {
+    color: #dc3545;
+}
+
+.notification.warning .notification-icon {
+    color: #ffc107;
+}
+
+.notification.info .notification-icon {
+    color: #3a86ff;
+}
+
+.notification-message {
+    flex: 1;
+}
+
+.notification-title {
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: 1rem;
+}
+
+.notification-text {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0;
+}
+
+.notification-close {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    color: #999;
+    cursor: pointer;
+    padding: 0;
+    margin-right: 10px;
+    transition: color 0.3s ease;
+}
+
+.notification-close:hover {
+    color: #666;
+}
+
+.notification-progress {
+    height: 3px;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.notification-progress-bar {
+    height: 100%;
+    transition: width 0.1s linear;
+}
+
+.notification.success .notification-progress-bar {
+    background: #28a745;
+}
+
+.notification.error .notification-progress-bar {
+    background: #dc3545;
+}
+
+.notification.warning .notification-progress-bar {
+    background: #ffc107;
+}
+
+.notification.info .notification-progress-bar {
+    background: #3a86ff;
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOutRight {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+}
+
+/* أنماط الإشعارات للشاشات الصغيرة */
+@media (max-width: 575.98px) {
+    .notification-container {
+        right: 10px;
+        left: 10px;
+        max-width: none;
+    }
+
+    .notification-content {
+        padding: 12px 15px;
+    }
+
+    .notification-icon {
+        font-size: 1.3rem;
+        margin-left: 10px;
+    }
+}

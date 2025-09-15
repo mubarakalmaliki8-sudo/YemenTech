@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YemenTech - معرض الصور</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="../libs/bootstrap/css/bootstrap.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="../libs/font-awesome/css/all.min.css">
+
+    <!-- WowSlider -->
+    <link rel="stylesheet" href="../libs/wow-slider/css/style.css">
+
+    <!-- Toast Notification -->
+    <link rel="stylesheet" href="../libs/toast-notification/toast.min.css">
+
+    <!-- Gallery CSS -->
+    <link rel="stylesheet" href="../css/gallery.css">
+</head>
+
+<body>
+    <!-- Header -->
+
+    <header class="site-header">
+        <div class="logo">
+            <i class="fas fa-microchip"></i>
+            <span>YemenTech</span>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="about.html"><i class="fas fa-home"></i> عن الشركة</a></li>
+                <li><a href="contact.html"><i class="fas fa-home"></i> منتجاتنا</a></li>
+                <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="services.html"><i class="fas fa-cogs"></i> الخدمات</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> تواصل معنا</a></li>
+                <li><a href="login.html"><i class="fas fa-user"></i> تسجيل دخول</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Main Content -->
+    <main class="gallery-main">
+        <div class="container">
+            <div class="gallery-header text-center">
+                <h1>معرض أعمالنا</h1>
+                <p class="lead">استكشف مشاريعنا وإنجازاتنا عبر معرض الصور</p>
+                <button id="showNotification" class="btn btn-primary mt-3">
+                    <i class="fas fa-bell me-2"></i>عرض إشعار تجريبي
+                </button>
+            </div>
+
+            <!-- WowSlider Container -->
+            <div class="wow-slider-container">
+                <h2>شريط صور متحرك باستخدام WowSlider</h2>
+                <div class="wow-slider">
+                    <div class="slider-placeholder">
+                        <i class="fas fa-images"></i>
+                        <h3>شريط الصور المتحرك</h3>
+                        <p>سيتم تنفيذ شريط الصور المتحرك باستخدام WowSlider</p>
+                        <button id="simulateSlider" class="btn btn-outline-primary">تشغيل محاكاة السلايدر</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image Gallery -->
+            <div class="image-gallery">
+                <h2>معرض الصور</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/400x300/3498db/ffffff?text=مشروع+1" alt="مشروع 1">
+                        <div class="gallery-overlay">
+                            <h3>مشروع تطوير ويب</h3>
+
+                            <p>تصميم وتطوير موقع إلكتروني متكامل</p>
+                            <button class="btn btn-sm btn-light view-image"
+                                data-img="https://via.placeholder.com/400x300/3498db/ffffff?text=مشروع+1">عرض
+                                الصورة</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/400x300/e74c3c/ffffff?text=مشروع+2" alt="مشروع 2">
+                        <div class="gallery-overlay">
+                            <h3>تطبيق جوال</h3>
+                            <p>تطبيق iOS و Android لمتجر إلكتروني</p>
+                            <button class="btn btn-sm btn-light view-image"
+                                data-img="https://via.placeholder.com/400x300/e74c3c/ffffff?text=مشروع+2">عرض
+                                الصورة</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/400x300/2ecc71/ffffff?text=مشروع+3" alt="مشروع 3">
+                        <div class="gallery-overlay">
+                            <h3>تصميم هوية بصرية</h3>
+                            <p>تصميم هوية بصرية متكاملة لشركة ناشئة</p>
+                            <button class="btn btn-sm btn-light view-image"
+                                data-img="https://via.placeholder.com/400x300/2ecc71/ffffff?text=مشروع+3">عرض
+                                الصورة</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/400x300/f39c12/ffffff?text=مشروع+4" alt="مشروع 4">
+                        <div class="gallery-overlay">
+                            <h3>نظام إدارة محتوى</h3>
+                            <p>نظام مخصص لإدارة المحتوى بكل كفاءة</p>
+                            <button class="btn btn-sm btn-light view-image"
+                                data-img="https://via.placeholder.com/400x300/f39c12/ffffff?text=مشروع+4">عرض
+                                الصورة</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/400x300/9b59b6/ffffff?text=مشروع+5" alt="مشروع 5">
+                        <div class="gallery-overlay">
+                            <h3>منصة تعليمية</h3>
+                            <p>منصة تعليمية متكاملة بخصائص متقدمة</p>
+                            <button class="btn btn-sm btn-light view-image"
+                                data-img="https://via.placeholder.com/400x300/9b59b6/ffffff?text=مشروع+5">عرض
+                                الصورة</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/400x300/34495e/ffffff?text=مشروع+6" alt="مشروع 6">
+                        <div class="gallery-overlay">
+                            <h3>تطبيق إدارة المهام</h3>
+                            <p>تطبيق لتنظيم المهام وزيادة الإنتاجية</p>
+                            <button class="btn btn-sm btn-light view-image"
+                                data-img="https://via.placeholder.com/400x300/34495e/ffffff?text=مشروع+6">عرض
+                                الصورة</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>YemenTech</h4>
+                    <p>شركة رائدة في مجال الحلول التقنية والبرمجية</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">عن الشركة</a></li>
+                        <li><a href="services.html">خدماتنا</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>اتصل بنا</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> صنعاء، اليمن</p>
+
+                    <p><i class="fas fa-phone"></i> +967 123 456 789</p>
+                    <p><i class="fas fa-envelope"></i> info@yementech.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 YemenTech. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="../libs/jquery/jquery.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="../libs/bootstrap/js/bootstrap.min.js"></script>
+
+    <!-- WowSlider JS -->
+    <script src="../libs/wow-slider/js/wow.min.js"></script>
+
+    <!-- Toast Notification JS -->
+    <script src="../libs/toast-notification/toast.min.js"></script>
+
+    <!-- Main JS -->
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
